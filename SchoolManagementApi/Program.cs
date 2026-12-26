@@ -1,4 +1,4 @@
-using System.Text;
+﻿using System.Text;
 using SchoolManagementApi.Data;
 using SchoolManagementApi.Models;
 using SchoolManagementApi.Repositories;
@@ -42,7 +42,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
 {
-    c.SwaggerDoc("v1", new OpenApiInfo { Title = "School Management API", Version = "v1" });
+    c.SwaggerDoc("v1", new OpenApiInfo { Title = "School Management API", Version = "v1", Description = "Demo account: youssefelalfiy1@gmail.com / 123456 (Admin), teacher1@school.test / 123456 (Teacher). Log in from /api/auth/login, then press Authorize and paste the token." });
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Name = "Authorization",
